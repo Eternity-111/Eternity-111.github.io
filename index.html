@@ -1,0 +1,103 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Simple Page</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <link href="https://cdn.jsdelivr.net/npm/font-awesome@4.7.0/css/font-awesome.min.css" rel="stylesheet">
+    <script>
+        tailwind.config = {
+            theme: {
+                extend: {
+                    colors: {
+                        primary: '#3b82f6',
+                        secondary: '#64748b',
+                    },
+                    fontFamily: {
+                        sans: ['Inter', 'system-ui', 'sans-serif'],
+                    },
+                }
+            }
+        }
+    </script>
+    <style type="text/tailwindcss">
+        @layer utilities {
+            .content-auto {
+                content-visibility: auto;
+            }
+            .text-balance {
+                text-wrap: balance;
+            }
+        }
+    </style>
+</head>
+<body class="bg-gray-50 font-sans text-gray-800 min-h-screen">
+    <!-- Header -->
+    <header class="bg-white shadow-sm">
+        <div class="container mx-auto px-4 py-6 flex justify-between items-center">
+            <h1 class="text-2xl font-bold text-primary">SimpleSite</h1>
+            <nav>
+                <ul class="flex space-x-6">
+                    <li><a href="#" class="text-secondary hover:text-primary transition-colors">Home</a></li>
+                    <li><a href="#" class="text-secondary hover:text-primary transition-colors">About</a></li>
+                    <li><a href="#" class="text-secondary hover:text-primary transition-colors">Contact</a></li>
+                </ul>
+            </nav>
+        </div>
+    </header>
+
+    <!-- Main Content -->
+    <main class="container mx-auto px-4 py-12">
+        <section class="max-w-3xl mx-auto text-center mb-16">
+            <h2 class="text-3xl font-bold mb-6 text-balance">Welcome to our simple website</h2>
+            <p class="text-gray-600 mb-8 text-lg text-balance">
+                A clean, minimal design focused on content and user experience.
+            </p>
+            <a href="#" class="inline-block bg-primary hover:bg-primary/90 text-white font-medium py-3 px-6 rounded-lg transition-all shadow-md hover:shadow-lg">
+                Get Started
+            </a>
+        </section>
+
+        <section class="grid md:grid-cols-3 gap-8">
+            <div class="bg-white p-6 rounded-lg shadow-sm hover:shadow-md transition-shadow">
+                <div class="text-primary text-3xl mb-4">
+                    <i class="fa fa-lightbulb-o"></i>
+                </div>
+                <h3 class="text-xl font-semibold mb-3">Simple</h3>
+                <p class="text-gray-600">Clean design with focus on usability and readability.</p>
+            </div>
+            
+            <div class="bg-white p-6 rounded-lg shadow-sm hover:shadow-md transition-shadow">
+                <div class="text-primary text-3xl mb-4">
+                    <i class="fa fa-bolt"></i>
+                </div>
+                <h3 class="text-xl font-semibold mb-3">Fast</h3>
+                <p class="text-gray-600">Optimized for performance and quick loading times.</p>
+            </div>
+            
+            <div class="bg-white p-6 rounded-lg shadow-sm hover:shadow-md transition-shadow">
+                <div class="text-primary text-3xl mb-4">
+                    <i class="fa fa-mobile"></i>
+                </div>
+                <h3 class="text-xl font-semibold mb-3">Responsive</h3>
+                <p class="text-gray-600">Looks great on all devices, from phones to desktops.</p>
+            </div>
+        </section>
+    </main>
+
+    <!-- Footer -->
+    <footer class="bg-gray-800 text-white mt-16">
+        <div class="container mx-auto px-4 py-8">
+            <div class="flex flex-col md:flex-row justify-between items-center">
+                <p class="mb-4 md:mb-0">&copy; 2023 SimpleSite. All rights reserved.</p>
+                <div class="flex space-x-4">
+                    <a href="#" class="hover:text-primary transition-colors"><i class="fa fa-twitter"></i></a>
+                    <a href="#" class="hover:text-primary transition-colors"><i class="fa fa-facebook"></i></a>
+                    <a href="#" class="hover:text-primary transition-colors"><i class="fa fa-instagram"></i></a>
+                </div>
+            </div>
+        </div>
+    </footer>
+</body>
+</html>
